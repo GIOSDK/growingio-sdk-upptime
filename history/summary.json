@@ -4,16 +4,16 @@
     "url": "https://repo.maven.apache.org/maven2/com/growingio/",
     "icon": "https://icons.duckduckgo.com/ip3/repo.maven.apache.org.ico",
     "slug": "android-sdk-maven",
-    "status": "down",
-    "uptime": "99.96%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.91%",
+    "status": "up",
+    "uptime": "99.92%",
+    "uptimeDay": "75.24%",
+    "uptimeWeek": "96.46%",
+    "uptimeMonth": "99.19%",
+    "uptimeYear": "99.84%",
     "time": 87,
-    "timeDay": 45,
-    "timeWeek": 59,
-    "timeMonth": 82,
+    "timeDay": 52,
+    "timeWeek": 60,
+    "timeMonth": 81,
     "timeYear": 84,
     "dailyMinutesDown": {
       "2025-12-05": 33,
@@ -24,7 +24,7 @@
       "2026-01-06": 108,
       "2026-04-15": 62,
       "2026-07-16": 133,
-      "2026-12-04": 0
+      "2026-12-04": 357
     }
   },
   {
@@ -172,14 +172,14 @@
     "url": "https://repo1.maven.org/maven2/io/growing/sdk/java/growingio-java-sdk/1.0.19-cdp/",
     "icon": "https://icons.duckduckgo.com/ip3/repo1.maven.org.ico",
     "slug": "java-sdk",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.96%",
+    "status": "up",
+    "uptime": "99.95%",
+    "uptimeDay": "75.25%",
+    "uptimeWeek": "96.46%",
+    "uptimeMonth": "99.19%",
+    "uptimeYear": "99.89%",
     "time": 88,
-    "timeDay": 60,
+    "timeDay": 62,
     "timeWeek": 67,
     "timeMonth": 75,
     "timeYear": 88,
@@ -187,7 +187,7 @@
       "2025-12-05": 33,
       "2026-04-15": 62,
       "2026-07-16": 132,
-      "2026-12-04": 0
+      "2026-12-04": 356
     }
   }
 ]
