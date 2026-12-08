@@ -4,16 +4,16 @@
     "url": "https://repo.maven.apache.org/maven2/com/growingio/",
     "icon": "https://icons.duckduckgo.com/ip3/repo.maven.apache.org.ico",
     "slug": "android-sdk-maven",
-    "status": "up",
+    "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "96.46%",
-    "uptimeMonth": "99.19%",
+    "uptimeMonth": "99.18%",
     "uptimeYear": "99.85%",
-    "time": 88,
-    "timeDay": 59,
-    "timeWeek": 62,
-    "timeMonth": 76,
+    "time": 87,
+    "timeDay": 43,
+    "timeWeek": 60,
+    "timeMonth": 75,
     "timeYear": 83,
     "dailyMinutesDown": {
       "2025-12-30": 19,
@@ -23,7 +23,8 @@
       "2026-01-06": 108,
       "2026-04-15": 62,
       "2026-07-16": 133,
-      "2026-12-04": 357
+      "2026-12-04": 357,
+      "2026-12-08": 0
     }
   },
   {
@@ -39,7 +40,7 @@
     "uptimeYear": "100.00%",
     "time": 508,
     "timeDay": 570,
-    "timeWeek": 478,
+    "timeWeek": 497,
     "timeMonth": 436,
     "timeYear": 491,
     "dailyMinutesDown": {}
@@ -57,7 +58,7 @@
     "uptimeYear": "100.00%",
     "time": 556,
     "timeDay": 151,
-    "timeWeek": 2494,
+    "timeWeek": 2193,
     "timeMonth": 1946,
     "timeYear": 691,
     "dailyMinutesDown": {}
@@ -75,7 +76,7 @@
     "uptimeYear": "100.00%",
     "time": 254,
     "timeDay": 404,
-    "timeWeek": 231,
+    "timeWeek": 257,
     "timeMonth": 283,
     "timeYear": 255,
     "dailyMinutesDown": {}
@@ -93,7 +94,7 @@
     "uptimeYear": "100.00%",
     "time": 2221,
     "timeDay": 2116,
-    "timeWeek": 1662,
+    "timeWeek": 1719,
     "timeMonth": 1759,
     "timeYear": 2243,
     "dailyMinutesDown": {}
@@ -111,7 +112,7 @@
     "uptimeYear": "100.00%",
     "time": 155,
     "timeDay": 279,
-    "timeWeek": 181,
+    "timeWeek": 185,
     "timeMonth": 173,
     "timeYear": 161,
     "dailyMinutesDown": {}
@@ -125,11 +126,11 @@
     "uptime": "99.84%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.20%",
+    "uptimeMonth": "99.69%",
     "uptimeYear": "99.67%",
     "time": 904,
     "timeDay": 985,
-    "timeWeek": 798,
+    "timeWeek": 784,
     "timeMonth": 714,
     "timeYear": 989,
     "dailyMinutesDown": {
@@ -161,7 +162,7 @@
     "uptimeYear": "100.00%",
     "time": 61,
     "timeDay": 40,
-    "timeWeek": 72,
+    "timeWeek": 77,
     "timeMonth": 92,
     "timeYear": 64,
     "dailyMinutesDown": {}
@@ -171,21 +172,22 @@
     "url": "https://repo1.maven.org/maven2/io/growing/sdk/java/growingio-java-sdk/1.0.19-cdp/",
     "icon": "https://icons.duckduckgo.com/ip3/repo1.maven.org.ico",
     "slug": "java-sdk",
-    "status": "up",
+    "status": "down",
     "uptime": "99.95%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "96.46%",
     "uptimeMonth": "99.19%",
     "uptimeYear": "99.90%",
     "time": 88,
-    "timeDay": 47,
-    "timeWeek": 57,
-    "timeMonth": 71,
+    "timeDay": 36,
+    "timeWeek": 56,
+    "timeMonth": 70,
     "timeYear": 88,
     "dailyMinutesDown": {
       "2026-04-15": 62,
       "2026-07-16": 132,
-      "2026-12-04": 356
+      "2026-12-04": 356,
+      "2026-12-08": 1
     }
   }
 ]
