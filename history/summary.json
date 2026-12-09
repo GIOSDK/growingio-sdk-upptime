@@ -4,15 +4,15 @@
     "url": "https://repo.maven.apache.org/maven2/com/growingio/",
     "icon": "https://icons.duckduckgo.com/ip3/repo.maven.apache.org.ico",
     "slug": "android-sdk-maven",
-    "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "96.46%",
-    "uptimeMonth": "99.18%",
-    "uptimeYear": "99.85%",
+    "status": "up",
+    "uptime": "99.86%",
+    "uptimeDay": "55.64%",
+    "uptimeWeek": "90.13%",
+    "uptimeMonth": "97.73%",
+    "uptimeYear": "99.73%",
     "time": 87,
-    "timeDay": 43,
-    "timeWeek": 60,
+    "timeDay": 57,
+    "timeWeek": 63,
     "timeMonth": 75,
     "timeYear": 83,
     "dailyMinutesDown": {
@@ -24,7 +24,8 @@
       "2026-04-15": 62,
       "2026-07-16": 133,
       "2026-12-04": 357,
-      "2026-12-08": 0
+      "2026-12-09": 44,
+      "2026-12-08": 595
     }
   },
   {
@@ -42,7 +43,7 @@
     "timeDay": 570,
     "timeWeek": 497,
     "timeMonth": 436,
-    "timeYear": 491,
+    "timeYear": 490,
     "dailyMinutesDown": {}
   },
   {
@@ -60,7 +61,7 @@
     "timeDay": 151,
     "timeWeek": 2193,
     "timeMonth": 1946,
-    "timeYear": 691,
+    "timeYear": 693,
     "dailyMinutesDown": {}
   },
   {
@@ -96,7 +97,7 @@
     "timeDay": 2116,
     "timeWeek": 1719,
     "timeMonth": 1759,
-    "timeYear": 2243,
+    "timeYear": 2244,
     "dailyMinutesDown": {}
   },
   {
@@ -126,12 +127,12 @@
     "uptime": "99.84%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.69%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
     "time": 904,
     "timeDay": 985,
     "timeWeek": 784,
-    "timeMonth": 714,
+    "timeMonth": 719,
     "timeYear": 989,
     "dailyMinutesDown": {
       "2025-12-20": 52,
@@ -172,22 +173,23 @@
     "url": "https://repo1.maven.org/maven2/io/growing/sdk/java/growingio-java-sdk/1.0.19-cdp/",
     "icon": "https://icons.duckduckgo.com/ip3/repo1.maven.org.ico",
     "slug": "java-sdk",
-    "status": "down",
-    "uptime": "99.95%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "96.46%",
-    "uptimeMonth": "99.19%",
-    "uptimeYear": "99.90%",
+    "status": "up",
+    "uptime": "99.89%",
+    "uptimeDay": "55.66%",
+    "uptimeWeek": "90.13%",
+    "uptimeMonth": "97.73%",
+    "uptimeYear": "99.77%",
     "time": 88,
-    "timeDay": 36,
-    "timeWeek": 56,
-    "timeMonth": 70,
-    "timeYear": 88,
+    "timeDay": 35,
+    "timeWeek": 54,
+    "timeMonth": 69,
+    "timeYear": 87,
     "dailyMinutesDown": {
       "2026-04-15": 62,
       "2026-07-16": 132,
       "2026-12-04": 356,
-      "2026-12-08": 1
+      "2026-12-09": 44,
+      "2026-12-08": 595
     }
   }
 ]
