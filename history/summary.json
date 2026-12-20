@@ -4,17 +4,17 @@
     "url": "https://repo.maven.apache.org/maven2/com/growingio/",
     "icon": "https://icons.duckduckgo.com/ip3/repo.maven.apache.org.ico",
     "slug": "android-sdk-maven",
-    "status": "down",
-    "uptime": "99.86%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.73%",
-    "uptimeYear": "99.73%",
-    "time": 87,
-    "timeDay": 30,
-    "timeWeek": 96,
-    "timeMonth": 76,
-    "timeYear": 84,
+    "status": "up",
+    "uptime": "99.85%",
+    "uptimeDay": "87.97%",
+    "uptimeWeek": "98.28%",
+    "uptimeMonth": "97.33%",
+    "uptimeYear": "99.70%",
+    "time": 88,
+    "timeDay": 117,
+    "timeWeek": 117,
+    "timeMonth": 82,
+    "timeYear": 85,
     "dailyMinutesDown": {
       "2025-12-30": 19,
       "2026-01-03": 35,
@@ -26,7 +26,8 @@
       "2026-12-04": 357,
       "2026-12-09": 44,
       "2026-12-08": 595,
-      "2026-12-19": 0
+      "2026-12-20": 88,
+      "2026-12-19": 85
     }
   },
   {
@@ -62,7 +63,7 @@
     "timeDay": 1881,
     "timeWeek": 2653,
     "timeMonth": 2091,
-    "timeYear": 736,
+    "timeYear": 738,
     "dailyMinutesDown": {}
   },
   {
@@ -98,7 +99,7 @@
     "timeDay": 3424,
     "timeWeek": 2213,
     "timeMonth": 1864,
-    "timeYear": 2239,
+    "timeYear": 2241,
     "dailyMinutesDown": {}
   },
   {
@@ -134,9 +135,8 @@
     "timeDay": 532,
     "timeWeek": 1328,
     "timeMonth": 874,
-    "timeYear": 1002,
+    "timeYear": 1004,
     "dailyMinutesDown": {
-      "2025-12-20": 52,
       "2025-12-22": 20,
       "2025-12-24": 41,
       "2026-02-26": 87,
@@ -174,24 +174,25 @@
     "url": "https://repo1.maven.org/maven2/io/growing/sdk/java/growingio-java-sdk/1.0.19-cdp/",
     "icon": "https://icons.duckduckgo.com/ip3/repo1.maven.org.ico",
     "slug": "java-sdk",
-    "status": "down",
-    "uptime": "99.89%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.73%",
-    "uptimeYear": "99.77%",
+    "status": "up",
+    "uptime": "99.87%",
+    "uptimeDay": "87.98%",
+    "uptimeWeek": "98.28%",
+    "uptimeMonth": "97.33%",
+    "uptimeYear": "99.74%",
     "time": 89,
-    "timeDay": 34,
-    "timeWeek": 73,
-    "timeMonth": 74,
-    "timeYear": 88,
+    "timeDay": 40,
+    "timeWeek": 70,
+    "timeMonth": 73,
+    "timeYear": 87,
     "dailyMinutesDown": {
       "2026-04-15": 62,
       "2026-07-16": 132,
       "2026-12-04": 356,
       "2026-12-09": 44,
       "2026-12-08": 595,
-      "2026-12-19": 0
+      "2026-12-20": 88,
+      "2026-12-19": 85
     }
   }
 ]
